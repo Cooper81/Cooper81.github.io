@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Denn's Apps – IPTV, Hub und Launcher</title>
+<meta name="description" content="Denn's Apps: IPTV-Player, Touch-Dashboard (Hub) und Fire-TV-Launcher auf einen Blick, mit Links zu allen Seiten und Downloads.">
+<link rel="icon" href="assets/launcher.png" type="image/png">
+<style>
+  :root{--bg:#05060d;--glass:rgba(24,26,43,.7);--line:rgba(255,255,255,.12);--text:#f5f6fd;--muted:#a3a7cb;--cyan:#22d3ee;--violet:#8b5cf6;--pink:#ec4899}
+  *{box-sizing:border-box}
+  [hidden]{display:none!important}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:radial-gradient(ellipse at 0% 100%,#0b2e36 0,transparent 55%),radial-gradient(ellipse at 100% 0%,#261b4b 0,transparent 55%),var(--bg);background-attachment:fixed;color:var(--text);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+  a{color:var(--cyan)}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+  header{display:flex;align-items:center;gap:12px;padding:20px 0}
+  .brand{font-weight:900;letter-spacing:.09em;text-transform:uppercase}
+  .brand span{font-weight:300;background:linear-gradient(90deg,var(--cyan),var(--violet),var(--pink));-webkit-background-clip:text;background-clip:text;color:transparent;margin-left:.3em}
+  nav{margin-left:auto;display:flex;gap:18px;font-size:15px}
+  nav a{color:var(--muted);text-decoration:none}
+  nav a:hover{color:var(--text)}
+  .hero{text-align:center;padding:64px 0 32px}
+  h1{font-size:clamp(32px,5vw,52px);line-height:1.1;margin:0 0 16px}
+  .grad{background:linear-gradient(90deg,var(--cyan),var(--violet),var(--pink));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .lead{color:var(--muted);font-size:18px;margin:0 auto;max-width:640px}
+  .pill{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:4px 14px;font-size:12px;font-weight:700;letter-spacing:.16em;color:var(--cyan);margin-bottom:18px}
+  .btn{display:inline-flex;align-items:center;gap:8px;padding:12px 26px;border-radius:999px;font-weight:700;text-decoration:none;color:#fff;background:linear-gradient(90deg,#0e9db5,#7c4deb,#d6337f)}
+  .btn.ghost{background:var(--glass);border:1px solid var(--line)}
+  .btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:auto}
+  section{padding:40px 0}
+  .apps{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+  .app{background:var(--glass);border:1px solid var(--line);border-radius:20px;padding:26px;display:flex;flex-direction:column;gap:14px;transition:border-color .2s,box-shadow .2s}
+  .app:hover{border-color:var(--violet);box-shadow:0 0 40px rgba(139,92,246,.2)}
+  .app img{width:120px;height:120px;object-fit:contain;align-self:center;filter:drop-shadow(0 0 24px rgba(139,92,246,.35))}
+  .app h2{font-size:24px;margin:0;text-align:center}
+  .app p{margin:0;color:var(--muted);font-size:15px;flex:1}
+  .app .btns{justify-content:center}
+  .app .btn{padding:10px 20px;font-size:15px}
+  footer{border-top:1px solid var(--line);margin-top:40px;padding:24px 0 40px;color:var(--muted);font-size:14px}
+  @media(max-width:760px){nav{display:none}.hero{padding-top:32px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand">Denn's<span>Apps</span></div>
+    <nav><a href="#apps">Apps</a><a href="https://github.com/Cooper81">GitHub</a></nav>
+  </header>
+
+  <div class="hero">
+    <div class="pill">IPTV · HUB · LAUNCHER</div>
+    <h1>Drei Apps, <span class="grad">ein</span> Zuhause.</h1>
+    <p class="lead">Player, Dashboard und Startbildschirm: alle meine Apps an einem Ort, mit Links zu den Seiten und zum Quellcode.</p>
+  </div>
+
+  <section id="apps">
+    <div class="apps">
+      <div class="app">
+        <img src="assets/iptv.png" alt="Logo von Denn's IPTV">
+        <h2>Denn's <span class="grad">IPTV</span></h2>
+        <p>Schlanker Xtream-Codes-Player für Android TV, Fire TV, Smartphones und Desktop. Live-TV mit Programmführer, Filme und Serien, bedienbar per Fernbedienung.</p>
+        <div class="btns">
+          <a class="btn" href="https://cooper81.github.io/Denn-s-IPTV/">Zur Seite</a>
+          <a class="btn ghost" href="https://github.com/Cooper81/Denn-s-IPTV">GitHub</a>
+        </div>
+      </div>
+      <div class="app">
+        <img src="assets/hub.webp" alt="Logo von Denn's Hub">
+        <h2>Denn's <span class="grad">Hub</span></h2>
+        <p>Touch-Dashboard für den Raspberry Pi: PC-Werte, Claude-Nutzung, Proxmox und Home-Assistant-Displayschaltung, mit Windows-Begleiter und Auto-Update.</p>
+        <div class="btns">
+          <a class="btn" href="https://cooper81.github.io/Denn-s-Hub/">Zur Seite</a>
+          <a class="btn ghost" href="https://github.com/Cooper81/Denn-s-Hub">GitHub</a>
+        </div>
+      </div>
+      <div class="app">
+        <img src="assets/launcher.png" alt="Logo von Denn's Launcher">
+        <h2>Denn's <span class="grad">Launcher</span></h2>
+        <p>Eigener Launcher für Fire TV mit Manager für Windows und Android: Apps sortieren und ausblenden, Hintergrund ändern, alles per WLAN einrichten.</p>
+        <div class="btns">
+          <a class="btn" href="https://cooper81.github.io/Denn-s-Launcher/">Zur Seite</a>
+          <a class="btn ghost" href="https://github.com/Cooper81/Denn-s-Launcher">GitHub</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>© Denn · <a href="https://github.com/Cooper81">github.com/Cooper81</a></footer>
+</div>
+</body>
+</html>
