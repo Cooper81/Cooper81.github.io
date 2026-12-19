@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Denn's Apps – IPTV, Hub und Launcher</title>
-<meta name="description" content="Denn's Apps: IPTV-Player, Touch-Dashboard (Hub) und Fire-TV-Launcher auf einen Blick, mit Links zu allen Seiten und Downloads.">
+<title>Denn's Apps – IPTV, Downloader, Launcher und Hub</title>
+<meta name="description" content="Denn's Apps: IPTV-Player, Downloader, Touch-Dashboard (Hub) und Fire-TV-Launcher auf einen Blick, mit Links zu allen Seiten und Downloads.">
 <link rel="icon" href="assets/launcher.png" type="image/png">
 <style>
   :root{--bg:#05060d;--glass:rgba(24,26,43,.7);--line:rgba(255,255,255,.12);--text:#f5f6fd;--muted:#a3a7cb;--cyan:#22d3ee;--violet:#8b5cf6;--pink:#ec4899}
@@ -37,6 +37,7 @@
   .app p{margin:0;color:var(--muted);font-size:15px;flex:1}
   .app .btns{justify-content:center}
   .app .btn{padding:10px 20px;font-size:15px}
+  @media(min-width:700px){.apps{grid-template-columns:1fr 1fr}}
   footer{border-top:1px solid var(--line);margin-top:40px;padding:24px 0 40px;color:var(--muted);font-size:14px}
   @media(max-width:760px){nav{display:none}.hero{padding-top:32px}}
 </style>
@@ -49,9 +50,9 @@
   </header>
 
   <div class="hero">
-    <div class="pill">IPTV · HUB · LAUNCHER</div>
-    <h1>Drei Apps, <span class="grad">ein</span> Zuhause.</h1>
-    <p class="lead">Player, Dashboard und Startbildschirm: alle meine Apps an einem Ort, mit Links zu den Seiten und zum Quellcode.</p>
+    <div class="pill">IPTV · DOWNLOADER · LAUNCHER · HUB</div>
+    <h1>Vier Apps, <span class="grad">ein</span> Zuhause.</h1>
+    <p class="lead">Player, Downloader, Dashboard und Startbildschirm: alle meine Apps an einem Ort, mit Links zu den Seiten und zum Quellcode.</p>
   </div>
 
   <section id="apps">
@@ -63,6 +64,15 @@
         <div class="btns">
           <a class="btn" href="https://cooper81.github.io/Denn-s-IPTV/">Zur Seite</a>
           <a class="btn ghost" href="https://github.com/Cooper81/Denn-s-IPTV">GitHub</a>
+        </div>
+      </div>
+      <div class="app">
+        <img src="assets/downloader.png" alt="Logo von Denn's Downloader">
+        <h2>Denn's <span class="grad">Downloader</span></h2>
+        <p>Filme und Serien aus deinem Xtream-Zugang auf PC, Handy oder NAS speichern. Für Windows und Android, mit Cover-Ordnern, mehreren Profilen und Auto-Update.</p>
+        <div class="btns">
+          <a class="btn" href="https://cooper81.github.io/Denn-s-Downloader/">Zur Seite</a>
+          <a class="btn ghost" href="https://github.com/Cooper81/Denn-s-Downloader">GitHub</a>
         </div>
       </div>
       <div class="app">
