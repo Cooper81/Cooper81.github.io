@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Denn's Apps – IPTV, Downloader, Launcher und Hub</title>
-<meta name="description" content="Denn's Apps: IPTV-Player, Downloader, Touch-Dashboard (Hub) und Fire-TV-Launcher auf einen Blick, mit Links zu allen Seiten und Downloads.">
+<title>Denn's Apps – IPTV, Launcher, Downloader, Hub und Erinnerung</title>
+<meta name="description" content="Denn's Apps: IPTV-Player, Downloader, Touch-Dashboard (Hub), Fire-TV-Launcher und Erinnerungs-App auf einen Blick, mit Links zu allen Seiten und Downloads.">
 <link rel="icon" href="assets/launcher.png" type="image/png">
 <style>
   :root{--bg:#05060d;--glass:rgba(24,26,43,.7);--line:rgba(255,255,255,.12);--text:#f5f6fd;--muted:#a3a7cb;--cyan:#22d3ee;--violet:#8b5cf6;--pink:#ec4899}
@@ -37,7 +37,7 @@
   .app p{margin:0;color:var(--muted);font-size:15px;flex:1}
   .app .btns{justify-content:center}
   .app .btn{padding:10px 20px;font-size:15px}
-  @media(min-width:700px){.apps{grid-template-columns:1fr 1fr}}
+  @media(min-width:700px){.apps{grid-template-columns:1fr 1fr}.app:last-child:nth-child(odd){grid-column:1/-1;justify-self:center;width:calc(50% - 10px)}}
   footer{border-top:1px solid var(--line);margin-top:40px;padding:24px 0 40px;color:var(--muted);font-size:14px}
   @media(max-width:760px){nav{display:none}.hero{padding-top:32px}}
 </style>
@@ -50,9 +50,9 @@
   </header>
 
   <div class="hero">
-    <div class="pill">IPTV · LAUNCHER · DOWNLOADER · HUB</div>
-    <h1>Vier Apps, <span class="grad">ein</span> Zuhause.</h1>
-    <p class="lead">Player, Downloader, Dashboard und Startbildschirm: alle meine Apps an einem Ort, mit Links zu den Seiten und zum Quellcode.</p>
+    <div class="pill">IPTV · LAUNCHER · DOWNLOADER · HUB · ERINNERUNG</div>
+    <h1>Fünf Apps, <span class="grad">ein</span> Zuhause.</h1>
+    <p class="lead">Player, Downloader, Dashboard, Startbildschirm und Erinnerungen: alle meine Apps an einem Ort, mit Links zu den Seiten und zum Quellcode.</p>
   </div>
 
   <section id="apps">
@@ -91,6 +91,15 @@
         <div class="btns">
           <a class="btn" href="https://cooper81.github.io/Denn-s-Hub/">Zur Seite</a>
           <a class="btn ghost" href="https://github.com/Cooper81/Denn-s-Hub">GitHub</a>
+        </div>
+      </div>
+      <div class="app">
+        <img src="assets/erinnerung.png" alt="Logo von Denn's Erinnerung">
+        <h2>Denn's <span class="grad">Erinnerung</span></h2>
+        <p>Erinnerungs-App für Android, die nachhakt, bis du bestätigst. Mit Wochentagen, Kalender-Regeln, drei Knöpfen auf Handy und Uhr und Auto-Update.</p>
+        <div class="btns">
+          <a class="btn" href="https://cooper81.github.io/Denn-s-Erinnerung/">Zur Seite</a>
+          <a class="btn ghost" href="https://github.com/Cooper81/Denn-s-Erinnerung">GitHub</a>
         </div>
       </div>
     </div>
